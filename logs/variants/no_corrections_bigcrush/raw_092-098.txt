@@ -1,0 +1,216 @@
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+                 Starting BigCrush
+                 Version: TestU01 1.2.3
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33c-raw
+
+
+sstring_HammingCorr test:
+-----------------------------------------------
+   N =  1,  n = 1000000000,  r = 10,   s = 10,   L = 30
+
+
+
+-----------------------------------------------
+Normal statistic                      :    0.47
+p-value of test                       :    0.32
+
+-----------------------------------------------
+CPU time used                    :  00:00:57.96
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33c-raw
+
+
+sstring_HammingCorr test:
+-----------------------------------------------
+   N =  1,  n = 100000000,  r = 10,   s = 10,   L = 300
+
+
+
+-----------------------------------------------
+Normal statistic                      :    0.11
+p-value of test                       :    0.46
+
+-----------------------------------------------
+CPU time used                    :  00:00:56.14
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33c-raw
+
+
+sstring_HammingCorr test:
+-----------------------------------------------
+   N =  1,  n = 100000000,  r = 10,   s = 10,   L = 1200
+
+
+
+-----------------------------------------------
+Normal statistic                      :   -1.68
+p-value of test                       :    0.95
+
+-----------------------------------------------
+CPU time used                    :  00:03:44.18
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33c-raw
+
+
+sstring_HammingIndep test:
+-----------------------------------------------
+   N = 10,  n = 30000000,  r =  0,   s = 3,   L = 30,   d = 0
+
+
+
+Counters with expected numbers >= 10
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :    0.15
+p-value of test                       :    0.58
+
+Kolmogorov-Smirnov- statistic = D-    :    0.45
+p-value of test                       :    0.01
+
+Anderson-Darling statistic = A2       :    2.13
+p-value of test                       :    0.08
+
+Test on the sum of all N observations
+Number of degrees of freedom          : 4890
+Chi-square statistic                  : 4988.52
+p-value of test                       :    0.16
+
+-----------------------------------------------
+CPU time used                    :  00:01:29.88
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33c-raw
+
+
+sstring_HammingIndep test:
+-----------------------------------------------
+   N = 10,  n = 30000000,  r = 27,   s = 3,   L = 30,   d = 0
+
+
+
+Counters with expected numbers >= 10
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :    0.12
+p-value of test                       :    0.71
+
+Kolmogorov-Smirnov- statistic = D-    :    0.28
+p-value of test                       :    0.17
+
+Anderson-Darling statistic = A2       :    0.55
+p-value of test                       :    0.69
+
+Test on the sum of all N observations
+Number of degrees of freedom          : 4890
+Chi-square statistic                  : 4897.15
+p-value of test                       :    0.47
+
+-----------------------------------------------
+CPU time used                    :  00:01:35.60
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33c-raw
+
+
+sstring_HammingIndep test:
+-----------------------------------------------
+   N =  1,  n = 30000000,  r =  0,   s = 4,   L = 300,   d = 0
+
+
+
+Counters with expected numbers >= 10
+-----------------------------------------------
+Number of degrees of freedom          : 4117
+Chi-square statistic                  : 4349.53
+p-value of test                       :  5.8e-3
+
+-----------------------------------------------
+CPU time used                    :  00:01:04.40
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33c-raw
+
+
+sstring_HammingIndep test:
+-----------------------------------------------
+   N =  1,  n = 30000000,  r = 26,   s = 4,   L = 300,   d = 0
+
+
+
+Counters with expected numbers >= 10
+-----------------------------------------------
+Number of degrees of freedom          : 4117
+Chi-square statistic                  : 4153.37
+p-value of test                       :    0.34
+
+-----------------------------------------------
+CPU time used                    :  00:01:09.84
+
+Generator state:
+
+
+
+
+
+========= Summary results of BigCrush =========
+
+ Version:          TestU01 1.2.3
+ Generator:        sel33c-raw
+ Number of statistics:  7
+ Total CPU time:   00:10:58.01
+
+ All tests were passed
+
+
+

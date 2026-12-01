@@ -1,0 +1,17 @@
+RNG_test using PractRand version 0.94
+RNG = RNG_stdin32, seed = unknown
+test set = core, folding = standard (32 bit)
+
+rng=RNG_stdin32, seed=unknown
+length= 512 megabytes (2^29 bytes), time= 3.0 seconds
+  Test Name                         Raw       Processed     Evaluation
+  Gap-16:B                          R=  +9.7  p =  1.8e-8   very suspicious  
+  ...and 177 test result(s) without anomalies
+
+rng=RNG_stdin32, seed=unknown
+length= 1 gigabyte (2^30 bytes), time= 5.9 seconds
+  Test Name                         Raw       Processed     Evaluation
+  Gap-16:A                          R=  +9.3  p =  1.3e-7   very suspicious  
+  Gap-16:B                          R= +15.6  p =  3.2e-13    FAIL           
+  ...and 190 test result(s) without anomalies
+

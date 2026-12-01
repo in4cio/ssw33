@@ -1,0 +1,248 @@
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+                 Starting BigCrush
+                 Version: TestU01 1.2.3
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33c-rev
+
+
+sspectral_Fourier3 test:
+-----------------------------------------------
+   N = 100000,  n = 16384,  r = 27,   s =    3,   k =   14
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    : 7.93e-3
+p-value of test                       :    0.59
+
+Kolmogorov-Smirnov- statistic = D-    : 7.65e-3
+p-value of test                       :    0.62
+
+Anderson-Darling statistic = A2       :    0.41
+p-value of test                       :    0.83
+
+-----------------------------------------------
+CPU time used                    :  00:00:38.99
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33c-rev
+
+
+sstring_LongestHeadRun test:
+-----------------------------------------------
+   N =  1,  n = 1000,  r =  0,   s = 3,   L = 10000020
+
+
+-----------------------------------------------
+Number of degrees of freedom          :    8
+Chi-square statistic                  :    3.76
+p-value of test                       :    0.88
+
+-----------------------------------------------
+Global longest run of 1               :   31.00
+p-value of test                       :    0.69
+
+
+
+-----------------------------------------------
+CPU time used                    :  00:01:26.45
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33c-rev
+
+
+sstring_LongestHeadRun test:
+-----------------------------------------------
+   N =  1,  n = 1000,  r = 27,   s = 3,   L = 10000020
+
+
+-----------------------------------------------
+Number of degrees of freedom          :    8
+Chi-square statistic                  :   10.31
+p-value of test                       :    0.24
+
+-----------------------------------------------
+Global longest run of 1               :   35.00
+p-value of test                       :    0.14
+
+
+
+-----------------------------------------------
+CPU time used                    :  00:01:28.71
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33c-rev
+
+
+sstring_PeriodsInStrings test:
+-----------------------------------------------
+   N = 10,  n = 500000000,  r =  0,   s =   10
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :   0.044
+p-value of test                       :    0.94
+
+Kolmogorov-Smirnov- statistic = D-    :    0.31
+p-value of test                       :    0.12
+
+Anderson-Darling statistic = A2       :    1.20
+p-value of test                       :    0.27
+
+Test on the sum of all N observations
+Number of degrees of freedom          :  200
+Chi-square statistic                  :  228.54
+p-value of test                       :    0.08
+
+-----------------------------------------------
+CPU time used                    :  00:02:23.18
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33c-rev
+
+
+sstring_PeriodsInStrings test:
+-----------------------------------------------
+   N = 10,  n = 500000000,  r = 20,   s =   10
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :    0.19
+p-value of test                       :    0.44
+
+Kolmogorov-Smirnov- statistic = D-    :    0.13
+p-value of test                       :    0.66
+
+Anderson-Darling statistic = A2       :    0.38
+p-value of test                       :    0.86
+
+Test on the sum of all N observations
+Number of degrees of freedom          :  200
+Chi-square statistic                  :  191.56
+p-value of test                       :    0.65
+
+-----------------------------------------------
+CPU time used                    :  00:02:30.12
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33c-rev
+
+
+sstring_HammingWeight2 test:
+-----------------------------------------------
+   N = 10,  n = 1000000000,  r =  0,   s = 3,   L = 1000000
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :    0.33
+p-value of test                       :    0.09
+
+Kolmogorov-Smirnov- statistic = D-    :    0.12
+p-value of test                       :    0.71
+
+Anderson-Darling statistic = A2       :    2.17
+p-value of test                       :    0.08
+
+Test on the sum of all N observations
+Number of degrees of freedom          : 10000
+Chi-square statistic                  : 9791.50
+p-value of test                       :    0.93
+
+-----------------------------------------------
+CPU time used                    :  00:00:57.57
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33c-rev
+
+
+sstring_HammingWeight2 test:
+-----------------------------------------------
+   N = 10,  n = 1000000000,  r = 27,   s = 3,   L = 1000000
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :    0.17
+p-value of test                       :    0.50
+
+Kolmogorov-Smirnov- statistic = D-    :    0.11
+p-value of test                       :    0.72
+
+Anderson-Darling statistic = A2       :    0.39
+p-value of test                       :    0.85
+
+Test on the sum of all N observations
+Number of degrees of freedom          : 10000
+Chi-square statistic                  :10033.87
+p-value of test                       :    0.40
+
+-----------------------------------------------
+CPU time used                    :  00:00:58.77
+
+Generator state:
+
+
+
+
+
+========= Summary results of BigCrush =========
+
+ Version:          TestU01 1.2.3
+ Generator:        sel33c-rev
+ Number of statistics:  9
+ Total CPU time:   00:10:23.80
+
+ All tests were passed
+
+
+

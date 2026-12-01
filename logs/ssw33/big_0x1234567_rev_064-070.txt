@@ -1,0 +1,208 @@
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+                 Starting BigCrush
+                 Version: TestU01 1.2.3
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33d-rev
+
+
+svaria_WeightDistrib test:
+-----------------------------------------------
+   N =  1,  n = 20000000,  r = 26,  k = 256,  Alpha =      0,  Beta = 0.0625
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   37
+Chi-square statistic                  :   39.64
+p-value of test                       :    0.35
+
+-----------------------------------------------
+CPU time used                    :  00:00:48.90
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33d-rev
+
+
+svaria_SumCollector test:
+-----------------------------------------------
+   N =  1,  n = 500000000,  r =  0,   g = 10
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   29
+Chi-square statistic                  :   34.64
+p-value of test                       :    0.22
+
+-----------------------------------------------
+CPU time used                    :  00:01:38.62
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33d-rev
+
+
+smarsa_MatrixRank test:
+-----------------------------------------------
+   N = 10,  n = 1000000,  r =  0,    s = 5,    L = 30,    k = 30
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :   0.042
+p-value of test                       :    0.94
+
+Kolmogorov-Smirnov- statistic = D-    :    0.24
+p-value of test                       :    0.26
+
+Anderson-Darling statistic = A2       :    1.07
+p-value of test                       :    0.32
+
+Test on the sum of all N observations
+Number of degrees of freedom          :   40
+Chi-square statistic                  :   51.56
+p-value of test                       :    0.10
+
+-----------------------------------------------
+CPU time used                    :  00:01:10.37
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33d-rev
+
+
+smarsa_MatrixRank test:
+-----------------------------------------------
+   N = 10,  n = 1000000,  r = 25,    s = 5,    L = 30,    k = 30
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :    0.12
+p-value of test                       :    0.68
+
+Kolmogorov-Smirnov- statistic = D-    :    0.17
+p-value of test                       :    0.49
+
+Anderson-Darling statistic = A2       :    0.28
+p-value of test                       :    0.95
+
+Test on the sum of all N observations
+Number of degrees of freedom          :   40
+Chi-square statistic                  :   39.97
+p-value of test                       :    0.47
+
+-----------------------------------------------
+CPU time used                    :  00:01:10.10
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33d-rev
+
+
+smarsa_MatrixRank test:
+-----------------------------------------------
+   N =  1,  n = 5000,  r =  0,    s = 4,    L = 1000,    k = 1000
+
+
+-----------------------------------------------
+Number of degrees of freedom          :    3
+Chi-square statistic                  :    2.16
+p-value of test                       :    0.54
+
+-----------------------------------------------
+CPU time used                    :  00:01:42.89
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33d-rev
+
+
+smarsa_MatrixRank test:
+-----------------------------------------------
+   N =  1,  n = 5000,  r = 26,    s = 4,    L = 1000,    k = 1000
+
+
+-----------------------------------------------
+Number of degrees of freedom          :    3
+Chi-square statistic                  :    2.00
+p-value of test                       :    0.57
+
+-----------------------------------------------
+CPU time used                    :  00:01:39.08
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33d-rev
+
+
+smarsa_MatrixRank test:
+-----------------------------------------------
+   N =  1,  n = 80,  r = 15,    s = 15,    L = 5000,    k = 5000
+
+
+-----------------------------------------------
+Number of degrees of freedom          :    2
+Chi-square statistic                  :    1.50
+p-value of test                       :    0.47
+
+-----------------------------------------------
+CPU time used                    :  00:01:36.97
+
+Generator state:
+
+
+
+
+
+========= Summary results of BigCrush =========
+
+ Version:          TestU01 1.2.3
+ Generator:        sel33d-rev
+ Number of statistics:  7
+ Total CPU time:   00:09:46.97
+
+ All tests were passed
+
+
+

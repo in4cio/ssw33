@@ -1,0 +1,221 @@
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+                 Starting BigCrush
+                 Version: TestU01 1.2.3
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33c-rev
+
+
+smarsa_BirthdaySpacings test:
+-----------------------------------------------
+   N = 20,  n = 30000000,  r = 14,    d = 65536,    t = 4,    p = 1
+
+
+      Number of cells = d^t = 18446744073709551616
+      Lambda = Poisson mean =     365.9182
+
+
+----------------------------------------------------
+Total expected number = N*Lambda      :    7318.36
+Total observed number                 :    7370
+p-value of test                       :    0.27
+
+
+-----------------------------------------------
+CPU time used                    :  00:02:41.37
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33c-rev
+
+
+smarsa_BirthdaySpacings test:
+-----------------------------------------------
+   N = 20,  n = 20000000,  r =  0,    d = 512,    t = 7,    p = 1
+
+
+      Number of cells = d^t = 9223372036854775808
+      Lambda = Poisson mean =     216.8404
+
+
+----------------------------------------------------
+Total expected number = N*Lambda      :    4336.81
+Total observed number                 :    4318
+p-value of test                       :    0.61
+
+
+-----------------------------------------------
+CPU time used                    :  00:01:55.41
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33c-rev
+
+
+smarsa_BirthdaySpacings test:
+-----------------------------------------------
+   N = 20,  n = 20000000,  r =  7,    d = 512,    t = 7,    p = 1
+
+
+      Number of cells = d^t = 9223372036854775808
+      Lambda = Poisson mean =     216.8404
+
+
+----------------------------------------------------
+Total expected number = N*Lambda      :    4336.81
+Total observed number                 :    4303
+p-value of test                       :    0.69
+
+
+-----------------------------------------------
+CPU time used                    :  00:02:01.85
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33c-rev
+
+
+smarsa_BirthdaySpacings test:
+-----------------------------------------------
+   N = 20,  n = 30000000,  r = 14,    d = 256,    t = 8,    p = 1
+
+
+      Number of cells = d^t = 18446744073709551616
+      Lambda = Poisson mean =     365.9182
+
+
+----------------------------------------------------
+Total expected number = N*Lambda      :    7318.36
+Total observed number                 :    7231
+p-value of test                       :    0.85
+
+
+-----------------------------------------------
+CPU time used                    :  00:03:04.00
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33c-rev
+
+
+smarsa_BirthdaySpacings test:
+-----------------------------------------------
+   N = 20,  n = 30000000,  r = 22,    d = 256,    t = 8,    p = 1
+
+
+      Number of cells = d^t = 18446744073709551616
+      Lambda = Poisson mean =     365.9182
+
+
+----------------------------------------------------
+Total expected number = N*Lambda      :    7318.36
+Total observed number                 :    7348
+p-value of test                       :    0.37
+
+
+-----------------------------------------------
+CPU time used                    :  00:03:05.00
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33c-rev
+
+
+smarsa_BirthdaySpacings test:
+-----------------------------------------------
+   N = 20,  n = 30000000,  r =  0,    d = 16,    t = 16,    p = 1
+
+
+      Number of cells = d^t = 18446744073709551616
+      Lambda = Poisson mean =     365.9182
+
+
+----------------------------------------------------
+Total expected number = N*Lambda      :    7318.36
+Total observed number                 :    7288
+p-value of test                       :    0.64
+
+
+-----------------------------------------------
+CPU time used                    :  00:03:41.35
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33c-rev
+
+
+smarsa_BirthdaySpacings test:
+-----------------------------------------------
+   N = 20,  n = 30000000,  r = 26,    d = 16,    t = 16,    p = 1
+
+
+      Number of cells = d^t = 18446744073709551616
+      Lambda = Poisson mean =     365.9182
+
+
+----------------------------------------------------
+Total expected number = N*Lambda      :    7318.36
+Total observed number                 :    7213
+p-value of test                       :    0.89
+
+
+-----------------------------------------------
+CPU time used                    :  00:03:45.80
+
+Generator state:
+
+
+
+
+
+========= Summary results of BigCrush =========
+
+ Version:          TestU01 1.2.3
+ Generator:        sel33c-rev
+ Number of statistics:  7
+ Total CPU time:   00:20:14.91
+
+ All tests were passed
+
+
+

@@ -1,0 +1,196 @@
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+                 Starting BigCrush
+                 Version: TestU01 1.2.3
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33d-raw
+
+
+svaria_AppearanceSpacings test:
+-----------------------------------------------
+   N =  1,   Q = 10000000,   K = 1000000000,   r = 0,   s = 3,   L = 15
+
+   Sequences of n = (K + Q)L =  15150000000 bits
+   Q = 10000000 initialization blocks
+   K = 1000000000 blocks for the test
+   the blocks have L = 15 bits
+
+
+
+-----------------------------------------------
+Normal statistic                      :   0.035
+p-value of test                       :    0.49
+
+-----------------------------------------------
+CPU time used                    :  00:00:50.74
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33d-raw
+
+
+svaria_AppearanceSpacings test:
+-----------------------------------------------
+   N =  1,   Q = 10000000,   K = 1000000000,   r = 27,   s = 3,   L = 15
+
+   Sequences of n = (K + Q)L =  15150000000 bits
+   Q = 10000000 initialization blocks
+   K = 1000000000 blocks for the test
+   the blocks have L = 15 bits
+
+
+
+-----------------------------------------------
+Normal statistic                      :    0.42
+p-value of test                       :    0.34
+
+-----------------------------------------------
+CPU time used                    :  00:00:51.03
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33d-raw
+
+
+svaria_WeightDistrib test:
+-----------------------------------------------
+   N =  1,  n = 20000000,  r =  0,  k = 256,  Alpha =      0,  Beta =   0.25
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   67
+Chi-square statistic                  :   62.67
+p-value of test                       :    0.63
+
+-----------------------------------------------
+CPU time used                    :  00:00:43.15
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33d-raw
+
+
+svaria_WeightDistrib test:
+-----------------------------------------------
+   N =  1,  n = 20000000,  r = 20,  k = 256,  Alpha =      0,  Beta =   0.25
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   67
+Chi-square statistic                  :   57.12
+p-value of test                       :    0.80
+
+-----------------------------------------------
+CPU time used                    :  00:00:51.03
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33d-raw
+
+
+svaria_WeightDistrib test:
+-----------------------------------------------
+   N =  1,  n = 20000000,  r = 28,  k = 256,  Alpha =      0,  Beta =   0.25
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   67
+Chi-square statistic                  :   61.04
+p-value of test                       :    0.68
+
+-----------------------------------------------
+CPU time used                    :  00:00:49.58
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33d-raw
+
+
+svaria_WeightDistrib test:
+-----------------------------------------------
+   N =  1,  n = 20000000,  r =  0,  k = 256,  Alpha =      0,  Beta = 0.0625
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   37
+Chi-square statistic                  :   30.81
+p-value of test                       :    0.75
+
+-----------------------------------------------
+CPU time used                    :  00:00:44.48
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33d-raw
+
+
+svaria_WeightDistrib test:
+-----------------------------------------------
+   N =  1,  n = 20000000,  r = 10,  k = 256,  Alpha =      0,  Beta = 0.0625
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   37
+Chi-square statistic                  :   61.46
+p-value of test                       :  7.0e-3
+
+-----------------------------------------------
+CPU time used                    :  00:00:48.97
+
+Generator state:
+
+
+
+
+
+========= Summary results of BigCrush =========
+
+ Version:          TestU01 1.2.3
+ Generator:        sel33d-raw
+ Number of statistics:  7
+ Total CPU time:   00:05:39.00
+
+ All tests were passed
+
+
+

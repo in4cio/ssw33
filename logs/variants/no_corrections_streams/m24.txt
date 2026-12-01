@@ -1,0 +1,23 @@
+RNG_test using PractRand version 0.94
+RNG = RNG_stdin32, seed = unknown
+test set = core, folding = standard (32 bit)
+
+rng=RNG_stdin32, seed=unknown
+length= 512 megabytes (2^29 bytes), time= 3.3 seconds
+  Test Name                         Raw       Processed     Evaluation
+  BCFN(2+0,13-1,T)                  R= +12.1  p =  5.5e-6   suspicious       
+  DC6-9x1Bytes-1                    R= +40.8  p =  1.1e-23    FAIL !!        
+  Gap-16:A                          R= +2000  p =  3e-1667    FAIL !!!!!!!!  
+  Gap-16:B                          R= +6287  p =  4e-5583    FAIL !!!!!!!!  
+  [Low8/32]Gap-16:B                 R=  +9.0  p =  3.2e-7   very suspicious  
+  [Low8/32]FPF-14+6/16:(0,14-0)     R= +78.8  p =  1.4e-72    FAIL !!!!      
+  [Low8/32]FPF-14+6/16:(1,14-0)     R= +75.4  p =  2.3e-69    FAIL !!!!      
+  [Low8/32]FPF-14+6/16:(2,14-0)     R= +38.5  p =  3.2e-35    FAIL !!!       
+  [Low8/32]FPF-14+6/16:(3,14-1)     R= +27.6  p =  3.3e-24    FAIL !!        
+  [Low8/32]FPF-14+6/16:(4,14-2)     R= +18.9  p =  2.8e-16    FAIL           
+  [Low8/32]FPF-14+6/16:(5,14-2)     R=  +6.8  p =  1.0e-5   unusual          
+  [Low8/32]FPF-14+6/16:(6,14-3)     R=  +8.7  p =  2.4e-7   mildly suspicious
+  [Low8/32]FPF-14+6/16:all          R=+111.4  p =  4.6e-104   FAIL !!!!!     
+  [Low8/32]FPF-14+6/16:cross        R= +19.1  p =  2.1e-16    FAIL !         
+  ...and 164 test result(s) without anomalies
+

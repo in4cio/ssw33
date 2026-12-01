@@ -1,0 +1,288 @@
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+                 Starting BigCrush
+                 Version: TestU01 1.2.3
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33d-raw
+
+
+sstring_HammingIndep test:
+-----------------------------------------------
+   N =  1,  n = 10000000,  r =  0,   s = 5,   L = 1200,   d = 0
+
+
+
+Counters with expected numbers >= 10
+-----------------------------------------------
+Number of degrees of freedom          : 11825
+Chi-square statistic                  :11839.74
+p-value of test                       :    0.46
+
+-----------------------------------------------
+CPU time used                    :  00:01:26.96
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33d-raw
+
+
+sstring_HammingIndep test:
+-----------------------------------------------
+   N =  1,  n = 10000000,  r = 25,   s = 5,   L = 1200,   d = 0
+
+
+
+Counters with expected numbers >= 10
+-----------------------------------------------
+Number of degrees of freedom          : 11825
+Chi-square statistic                  :12025.56
+p-value of test                       :    0.10
+
+-----------------------------------------------
+CPU time used                    :  00:01:29.52
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33d-raw
+
+
+sstring_Run test:
+-----------------------------------------------
+   N =  1,  n = 2000000000,  r =  0,   s =    3
+
+
+-----------------------------------------------
+Total number of 1 runs:  2000000000
+
+Number of degrees of freedom          :   54
+Chi2 statistic for number of runs     :   66.81
+p-value of test                       :    0.11
+
+
+-----------------------------------------------
+Total number of bits:  7999995531
+
+Normal statistic for number of bits   :  -0.035
+p-value of test                       :    0.51
+
+
+
+-----------------------------------------------
+CPU time used                    :  00:01:10.00
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33d-raw
+
+
+sstring_Run test:
+-----------------------------------------------
+   N =  1,  n = 2000000000,  r = 27,   s =    3
+
+
+-----------------------------------------------
+Total number of 1 runs:  2000000000
+
+Number of degrees of freedom          :   54
+Chi2 statistic for number of runs     :   55.22
+p-value of test                       :    0.43
+
+
+-----------------------------------------------
+Total number of bits:  8000026506
+
+Normal statistic for number of bits   :    0.21
+p-value of test                       :    0.42
+
+
+
+-----------------------------------------------
+CPU time used                    :  00:01:14.51
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33d-raw
+
+
+sstring_AutoCor test:
+-----------------------------------------------
+   N = 10,  n = 1000000030,  r =  0,   s = 3,   d = 1
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :    0.24
+p-value of test                       :    0.28
+
+Kolmogorov-Smirnov- statistic = D-    :   0.066
+p-value of test                       :    0.88
+
+Anderson-Darling statistic = A2       :    0.67
+p-value of test                       :    0.58
+
+Tests on the sum of all N observations
+Standardized normal statistic         :   -1.00
+p-value of test                       :    0.84
+
+Sample variance                       :    0.75
+p-value of test                       :    0.67
+
+-----------------------------------------------
+CPU time used                    :  00:01:37.25
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33d-raw
+
+
+sstring_AutoCor test:
+-----------------------------------------------
+   N = 10,  n = 1000000029,  r =  0,   s = 3,   d = 3
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :    0.16
+p-value of test                       :    0.54
+
+Kolmogorov-Smirnov- statistic = D-    :    0.33
+p-value of test                       :    0.09
+
+Anderson-Darling statistic = A2       :    1.04
+p-value of test                       :    0.34
+
+Tests on the sum of all N observations
+Standardized normal statistic         :    0.57
+p-value of test                       :    0.29
+
+Sample variance                       :    0.87
+p-value of test                       :    0.55
+
+-----------------------------------------------
+CPU time used                    :  00:01:14.43
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33d-raw
+
+
+sstring_AutoCor test:
+-----------------------------------------------
+   N = 10,  n = 1000000030,  r = 27,   s = 3,   d = 1
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :    0.21
+p-value of test                       :    0.35
+
+Kolmogorov-Smirnov- statistic = D-    :    0.21
+p-value of test                       :    0.35
+
+Anderson-Darling statistic = A2       :    0.69
+p-value of test                       :    0.56
+
+Tests on the sum of all N observations
+Standardized normal statistic         : 5.82e-3
+p-value of test                       :    0.50
+
+Sample variance                       :    0.32
+p-value of test                       :    0.97
+
+-----------------------------------------------
+CPU time used                    :  00:01:42.28
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33d-raw
+
+
+sstring_AutoCor test:
+-----------------------------------------------
+   N = 10,  n = 1000000029,  r = 27,   s = 3,   d = 3
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :    0.17
+p-value of test                       :    0.52
+
+Kolmogorov-Smirnov- statistic = D-    :    0.18
+p-value of test                       :    0.46
+
+Anderson-Darling statistic = A2       :    0.46
+p-value of test                       :    0.79
+
+Tests on the sum of all N observations
+Standardized normal statistic         :  -0.022
+p-value of test                       :    0.51
+
+Sample variance                       :    0.55
+p-value of test                       :    0.84
+
+-----------------------------------------------
+CPU time used                    :  00:01:17.05
+
+Generator state:
+
+
+
+
+
+========= Summary results of BigCrush =========
+
+ Version:          TestU01 1.2.3
+ Generator:        sel33d-raw
+ Number of statistics:  10
+ Total CPU time:   00:11:12.03
+
+ All tests were passed
+
+
+

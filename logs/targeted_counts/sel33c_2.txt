@@ -1,0 +1,1 @@
+N=2^38 zeros=152 (uniform 64.0) adjacent_equal=95 (uniform 64.0)

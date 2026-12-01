@@ -1,0 +1,114 @@
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+                 Starting BigCrush
+                 Version: TestU01 1.2.3
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33d-raw
+
+
+snpair_ClosePairs test:
+-----------------------------------------------
+   N = 20,  n = 4000000,  r =  0,  t = 5,  p = 0,  m = 30,  Torus =  TRUE
+
+
+---------------------------------------
+Test based on the 2 nearest points (NP):
+
+Stat. AD on the N values (NP)         :    0.42
+p-value of test                       :    0.83
+
+
+A2 test based on the spacings between the
+   successive jump times of process Y_n(t):
+
+A2 test on the values of A2 (m-NP)    :    0.72
+p-value of test                       :    0.54
+
+Test on the Nm values of W_{n,i}(mNP1):    0.42
+p-value of test                       :    0.83
+
+Test on the jump times of Y
+   (superposition of Yn):
+
+Expected number of jumps of Y = mN    :     600
+Number of jumps of Y                  :     594
+p-value of test                       :    0.59
+
+Stat. AD (mNP2)                       :    2.05
+p-value of test                       :    0.09
+
+Stat. AD after spacings (mNP2-S)      :    0.66
+p-value of test                       :    0.59
+
+-----------------------------------------------
+CPU time used                    :  00:01:32.01
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33d-raw
+
+
+snpair_ClosePairs test:
+-----------------------------------------------
+   N = 10,  n = 3000000,  r =  0,  t = 9,  p = 0,  m = 30,  Torus =  TRUE
+
+
+---------------------------------------
+Test based on the 2 nearest points (NP):
+
+Stat. AD on the N values (NP)         :    0.93
+p-value of test                       :    0.39
+
+
+A2 test based on the spacings between the
+   successive jump times of process Y_n(t):
+
+A2 test on the values of A2 (m-NP)    :    0.81
+p-value of test                       :    0.47
+
+Test on the Nm values of W_{n,i}(mNP1):    0.95
+p-value of test                       :    0.38
+
+Test on the jump times of Y
+   (superposition of Yn):
+
+Expected number of jumps of Y = mN    :     300
+Number of jumps of Y                  :     318
+p-value of test                       :    0.16
+
+Stat. AD (mNP2)                       :    1.04
+p-value of test                       :    0.34
+
+Stat. AD after spacings (mNP2-S)      :    1.43
+p-value of test                       :    0.20
+
+-----------------------------------------------
+CPU time used                    :  00:02:33.46
+
+Generator state:
+
+
+
+
+
+========= Summary results of BigCrush =========
+
+ Version:          TestU01 1.2.3
+ Generator:        sel33d-raw
+ Number of statistics:  12
+ Total CPU time:   00:04:06.12
+
+ All tests were passed
+
+
+

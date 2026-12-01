@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "SSW33: a self-selecting multi-word Weyl generator"
+type: software
+authors:
+  - given-names: Richard
+    family-names: "[SURNAME]"
+    orcid: "https://orcid.org/0000-0001-8221-0666"
+    affiliation: "Universidade da Beira Interior and Instituto de Telecomunicações, Covilhã, Portugal"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-01"
+keywords: [pseudorandom number generation, Weyl sequence, subset-sum generator, jump-ahead, simulation]

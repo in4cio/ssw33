@@ -1,0 +1,60 @@
+RNG_test using PractRand version 0.94
+RNG = RNG_stdin32, seed = unknown
+test set = core, folding = standard (32 bit)
+
+rng=RNG_stdin32, seed=unknown
+length= 128 megabytes (2^27 bytes), time= 2.6 seconds
+  no anomalies in 154 test result(s)
+
+rng=RNG_stdin32, seed=unknown
+length= 256 megabytes (2^28 bytes), time= 5.3 seconds
+  Test Name                         Raw       Processed     Evaluation
+  [Low1/32]BCFN(2+2,13-6,T)         R= +10.2  p =  6.1e-4   unusual          
+  ...and 164 test result(s) without anomalies
+
+rng=RNG_stdin32, seed=unknown
+length= 512 megabytes (2^29 bytes), time= 11.1 seconds
+  no anomalies in 178 test result(s)
+
+rng=RNG_stdin32, seed=unknown
+length= 1 gigabyte (2^30 bytes), time= 21.2 seconds
+  no anomalies in 192 test result(s)
+
+rng=RNG_stdin32, seed=unknown
+length= 2 gigabytes (2^31 bytes), time= 40.6 seconds
+  Test Name                         Raw       Processed     Evaluation
+  [Low1/32]BCFN(2+5,13-5,T)         R= +11.2  p =  1.4e-4   unusual          
+  [Low1/32]BCFN(2+8,13-7,T)         R= +17.9  p =  5.1e-6   unusual          
+  ...and 202 test result(s) without anomalies
+
+rng=RNG_stdin32, seed=unknown
+length= 4 gigabytes (2^32 bytes), time= 80.9 seconds
+  Test Name                         Raw       Processed     Evaluation
+  [Low1/32]BCFN(2+0,13-3,T)         R= +11.4  p =  3.4e-5   mildly suspicious
+  [Low1/32]BCFN(2+4,13-4,T)         R= +13.7  p =  6.0e-6   mildly suspicious
+  [Low1/32]BCFN(2+5,13-5,T)         R= +22.7  p =  4.7e-9   very suspicious  
+  [Low1/32]BCFN(2+8,13-6,T)         R= +28.1  p =  4.5e-10  very suspicious  
+  [Low1/32]BCFN(2+9,13-7,T)         R= +21.1  p =  5.7e-7   mildly suspicious
+  [Low1/32]BCFN(2+12,13-9,T)        R= +27.1  p =  3.3e-7   mildly suspicious
+  ...and 210 test result(s) without anomalies
+
+rng=RNG_stdin32, seed=unknown
+length= 8 gigabytes (2^33 bytes), time= 157 seconds
+  Test Name                         Raw       Processed     Evaluation
+  [Low1/32]BCFN(2+0,13-2,T)         R= +11.7  p =  1.4e-5   suspicious       
+  [Low1/32]BCFN(2+3,13-3,T)         R= +10.9  p =  5.6e-5   unusual          
+  [Low1/32]BCFN(2+4,13-3,T)         R= +13.0  p =  6.2e-6   mildly suspicious
+  [Low1/32]BCFN(2+5,13-4,T)         R= +29.1  p =  1.1e-12    FAIL           
+  [Low1/32]BCFN(2+6,13-5,T)         R= +25.0  p =  5.7e-10   VERY SUSPICIOUS 
+  [Low1/32]BCFN(2+7,13-5,T)         R= +29.9  p =  6.7e-12   VERY SUSPICIOUS 
+  [Low1/32]BCFN(2+8,13-6,T)         R= +48.0  p =  6.9e-17    FAIL !         
+  [Low1/32]BCFN(2+9,13-6,T)         R= +38.0  p =  1.9e-13    FAIL           
+  [Low1/32]BCFN(2+10,13-7,T)        R= +23.8  p =  8.8e-8   suspicious       
+  [Low1/32]BCFN(2+11,13-8,T)        R= +37.5  p =  1.8e-10   VERY SUSPICIOUS 
+  [Low1/32]BCFN(2+12,13-8,T)        R= +51.8  p =  4.3e-14    FAIL           
+  [Low1/32]BCFN(2+13,13-9,T)        R= +23.9  p =  1.7e-6   unusual          
+  [Low1/32]BCFN(2+14,13-9,T)        R= +22.3  p =  3.9e-6   unusual          
+  [Low1/32]Gap-16:A                 R=  +6.0  p =  1.7e-4   unusual          
+  [Low1/32]Gap-16:B                 R=  +4.6  p =  8.2e-4   unusual          
+  ...and 214 test result(s) without anomalies
+

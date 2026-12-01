@@ -1,0 +1,214 @@
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+                 Starting BigCrush
+                 Version: TestU01 1.2.3
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33d-rev
+
+
+svaria_SampleProd test:
+-----------------------------------------------
+   N = 40,  n = 10000000,  r =  0,   t = 8
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :    0.12
+p-value of test                       :    0.29
+
+Kolmogorov-Smirnov- statistic = D-    :    0.11
+p-value of test                       :    0.37
+
+Anderson-Darling statistic = A2       :    0.77
+p-value of test                       :    0.50
+
+-----------------------------------------------
+CPU time used                    :  00:01:36.45
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33d-rev
+
+
+svaria_SampleProd test:
+-----------------------------------------------
+   N = 20,  n = 10000000,  r =  0,   t = 16
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :    0.23
+p-value of test                       :    0.09
+
+Kolmogorov-Smirnov- statistic = D-    :   0.041
+p-value of test                       :    0.91
+
+Anderson-Darling statistic = A2       :    1.30
+p-value of test                       :    0.23
+
+-----------------------------------------------
+CPU time used                    :  00:01:05.52
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33d-rev
+
+
+svaria_SampleProd test:
+-----------------------------------------------
+   N = 20,  n = 10000000,  r =  0,   t = 24
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :   0.015
+p-value of test                       :    0.98
+
+Kolmogorov-Smirnov- statistic = D-    :    0.22
+p-value of test                       :    0.12
+
+Anderson-Darling statistic = A2       :    2.03
+p-value of test                       :    0.09
+
+-----------------------------------------------
+CPU time used                    :  00:01:20.43
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33d-rev
+
+
+svaria_SampleMean test:
+-----------------------------------------------
+   N = 20000000,  n = 30,  r =  0
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    : 1.06e-4
+p-value of test                       :    0.64
+
+Kolmogorov-Smirnov- statistic = D-    : 6.07e-5
+p-value of test                       :    0.86
+
+Anderson-Darling statistic = A2       :    0.18
+p-value of test                       :    0.9952
+
+-----------------------------------------------
+CPU time used                    :  00:00:12.84
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33d-rev
+
+
+svaria_SampleMean test:
+-----------------------------------------------
+   N = 20000000,  n = 30,  r = 10
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    : 1.18e-4
+p-value of test                       :    0.57
+
+Kolmogorov-Smirnov- statistic = D-    : 2.05e-4
+p-value of test                       :    0.18
+
+Anderson-Darling statistic = A2       :    1.00
+p-value of test                       :    0.36
+
+-----------------------------------------------
+CPU time used                    :  00:00:14.56
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33d-rev
+
+
+svaria_SampleCorr test:
+-----------------------------------------------
+   N =  1,  n = 2000000000,  r =  0,   k = 1
+
+
+-----------------------------------------------
+Normal statistic                      :   0.027
+p-value of test                       :    0.49
+
+-----------------------------------------------
+CPU time used                    :  00:00:19.88
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+sel33d-rev
+
+
+svaria_SampleCorr test:
+-----------------------------------------------
+   N =  1,  n = 2000000000,  r =  0,   k = 2
+
+
+-----------------------------------------------
+Normal statistic                      :    0.40
+p-value of test                       :    0.35
+
+-----------------------------------------------
+CPU time used                    :  00:00:19.50
+
+Generator state:
+
+
+
+
+
+========= Summary results of BigCrush =========
+
+ Version:          TestU01 1.2.3
+ Generator:        sel33d-rev
+ Number of statistics:  7
+ Total CPU time:   00:05:09.23
+
+ All tests were passed
+
+
+
