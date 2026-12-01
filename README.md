@@ -12,7 +12,7 @@ SSW33 passes SmallCrush, Crush and BigCrush (TestU01), and PractRand to 512 GB, 
 
 This repository holds the code, analysis programs and complete test logs behind the paper
 
-> Richard [SURNAME], *SSW33: a self-selecting multi-word Weyl generator with exact period, exact one-dimensional uniformity and constant-time jump-ahead*, submitted to Mathematics and Computers in Simulation.
+> Pedro R. M. Inácio, *SSW33: a self-selecting multi-word Weyl generator with exact period, exact one-dimensional uniformity and constant-time jump-ahead*, submitted to Mathematics and Computers in Simulation.
 
 ## Minimal use
 
